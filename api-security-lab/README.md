@@ -21,10 +21,12 @@ testable group of REST endpoints.
 > federated-identity impersonation, UMA authorization bypass) derived from
 > this codebase, each with root cause and remediation notes.
 
-> **Runbook (Korean)**: see [RUNBOOK.md](RUNBOOK.md) for a step-by-step guide to
+> **Runbook**: see [RUNBOOK.en.md](RUNBOOK.en.md) (also
+> [한국어](RUNBOOK.md) · [日本語](RUNBOOK.ja.md)) for a step-by-step guide to
 > build, run and reproduce all 17 scenarios (and the LLM lab) with verified
 > commands. When something breaks, see
-> [INCIDENT-RUNBOOK.md](INCIDENT-RUNBOOK.md) for symptom → cause → diagnosis →
+> [INCIDENT-RUNBOOK.en.md](INCIDENT-RUNBOOK.en.md) (also
+> [한국어](INCIDENT-RUNBOOK.md) · [日本語](INCIDENT-RUNBOOK.ja.md)) for symptom → cause → diagnosis →
 > recovery playbooks (port clashes, mTLS keystore, invalid_client, CSRF 403, DB
 > connectivity, profiles, cert expiry, ...).
 

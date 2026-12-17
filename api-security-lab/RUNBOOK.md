@@ -1,5 +1,7 @@
 # 실행 런북 (Runbook) — 취약점 시나리오 테스트
 
+> 🌐 [한국어](RUNBOOK.md) · [English](RUNBOOK.en.md) · [日本語](RUNBOOK.ja.md)
+
 이 문서는 `api-security-lab`을 띄우고 **취약점 시나리오(17건)** 와 **LLM 보안 랩**을
 직접 재현해 보기 위한 단계별 실행 가이드입니다. 각 명령은 로컬에서 동작을
 확인한 것들입니다.

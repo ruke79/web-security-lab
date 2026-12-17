@@ -1,5 +1,7 @@
 # 운영 장애대응 런북 (Incident Response Runbook)
 
+> 🌐 [한국어](INCIDENT-RUNBOOK.md) · [English](INCIDENT-RUNBOOK.en.md) · [日本語](INCIDENT-RUNBOOK.ja.md)
+
 이 문서는 `api-security-lab`을 로컬/훈련 환경에서 운영할 때 자주 마주치는 **장애
 상황별 진단·복구 절차**를 정리한 것입니다. 각 항목은 *증상 → 원인 → 진단 → 복구 →
 예방* 순서입니다. 여기 실린 장애는 대부분 이 프로젝트에서 실제로 발생했던 것들이며,
