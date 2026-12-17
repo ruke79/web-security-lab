@@ -1,4 +1,4 @@
-# www-security
+# web-security-lab
 
 > 🌐 [日本語](README.md) · [한국어](README.ko.md) · [English](README.en.md)
 
