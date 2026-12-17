@@ -22,7 +22,11 @@
     </description>
 
     <properties>
-        <java.version>17</java.version>
+        <!-- Build against the Java 21 LTS line (the stream that still receives
+             quarterly security updates; verified on OpenJDK 21.0.13+). Spring
+             Boot's parent maps this to maven.compiler.release, so the bytecode
+             targets 21 and no 17-only API is assumed. -->
+        <java.version>21</java.version>
     </properties>
 
     <dependencies>
