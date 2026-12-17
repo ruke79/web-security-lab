@@ -49,6 +49,22 @@ README](api-security-lab/README.md) を参照してください。
 ミス」、IDOR・mTLS の掘り下げを含む)をまとめた実務活用ガイドは
 [USE-CASES.md](api-security-lab/USE-CASES.md) を参照してください。
 
+## LLM / GenAI セキュリティラボ(`claude/llm-security-lab` ブランチ)
+
+**OWASP Top 10 for LLM Applications** を再現するラボを `api-security-lab` に追加した
+開発ブランチです(まだ `main` には統合していません)。`/api/lab/llm/**` で、プロンプト
+インジェクション(直接・間接/RAG)、安全でない出力処理、過剰なエージェンシー
+(Excessive Agency)を、それぞれ**脆弱版と安全版のペア**で試せます。既定は決定論的な
+オフラインのモックモデルなので、GPU・ネットワーク・API キーなしで攻撃を再現でき、
+`APP_LAB_LLM_PROVIDER=ollama` で実際のローカルモデル(Ollama)にも切り替えられます。
+詳細は[プロジェクトの README](api-security-lab/README.md) の「LLM / GenAI security lab」
+セクションを参照してください。
+
+```bash
+git checkout claude/llm-security-lab
+cd api-security-lab && mvn spring-boot:run
+```
+
 ## 実証した脆弱性シナリオ（17件）
 
 各シナリオは**攻撃の再現手順・根本原因・実運用での対応**をセットで記録しています。
