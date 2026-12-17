@@ -52,6 +52,19 @@ app:
   # can validate all of them (Chapter 7/9 "OAuth 2.0 core / profiles").
   issuer-uri: http://localhost:${APP_PORT:19080}
 
+  # LLM / GenAI security lab (/api/lab/llm/**). The lab needs "an LLM"; by
+  # default it uses a deterministic, offline MOCK model so the OWASP LLM Top 10
+  # attacks reproduce with no GPU, no network and no API key. Set provider to
+  # "ollama" to run the same attacks against a real local model instead:
+  #   ollama serve && ollama pull llama3.2
+  #   APP_LAB_LLM_PROVIDER=ollama mvn spring-boot:run
+  lab:
+    llm:
+      provider: ${APP_LAB_LLM_PROVIDER:mock}   # mock | ollama
+      ollama:
+        base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+        model: ${OLLAMA_MODEL:llama3.2}
+
   # Chapter 4 - Mutual Authentication with TLS.
   # A *second*, dedicated Tomcat connector is opened on this port, configured
   # to request (but not force, at the TLS layer) a client certificate. The
