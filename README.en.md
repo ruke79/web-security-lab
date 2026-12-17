@@ -52,19 +52,18 @@ For a real-world usage guide describing how each mechanism/vulnerability is used
 in practice ("situation → how it applies → common mistakes," including in-depth
 IDOR and mTLS sections), see [USE-CASES.md](api-security-lab/USE-CASES.md).
 
-## LLM / GenAI security lab (`claude/llm-security-lab` branch)
+## LLM / GenAI security lab
 
-A development branch that adds an **OWASP Top 10 for LLM Applications** lab to
-`api-security-lab` (not yet merged into `main`). Under `/api/lab/llm/**` you can
-try prompt injection (direct and indirect/RAG), insecure output handling, and
-excessive agency — each as a **vulnerable + safe pair**. It defaults to a
+`api-security-lab` includes an **OWASP Top 10 for LLM Applications** lab
+(`/api/lab/llm/**`), added on the `claude/llm-security-lab` development branch.
+Under it you can try prompt injection (direct and indirect/RAG), insecure output
+handling, and excessive agency — each as a **vulnerable + safe pair**. It defaults to a
 deterministic, offline mock model so the attacks reproduce with no GPU, network
 or API key, and `APP_LAB_LLM_PROVIDER=ollama` switches it to a real local model
 (Ollama). See the "LLM / GenAI security lab" section of the
 [project README](api-security-lab/README.md) for details.
 
 ```bash
-git checkout claude/llm-security-lab
 cd api-security-lab && mvn spring-boot:run
 ```
 

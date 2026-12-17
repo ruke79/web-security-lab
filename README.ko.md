@@ -47,11 +47,11 @@ README](api-security-lab/README.md)를 참고하세요.
 심화 포함) 정리한 실무 활용 가이드(한글)는
 [USE-CASES.md](api-security-lab/USE-CASES.md)를 참고하세요.
 
-## LLM / GenAI 보안 랩(`claude/llm-security-lab` 브랜치)
+## LLM / GenAI 보안 랩
 
-**OWASP Top 10 for LLM Applications**를 재현하는 랩을 `api-security-lab`에 추가한
-개발 브랜치입니다(아직 `main`에는 병합되지 않았습니다). `/api/lab/llm/**`에서 프롬프트
-인젝션(직접·간접/RAG), 안전하지 않은 출력 처리, 과도한 에이전시(Excessive Agency)를
+`api-security-lab`에는 **OWASP Top 10 for LLM Applications**를 재현하는 랩
+(`/api/lab/llm/**`)이 포함됩니다(개발 브랜치 `claude/llm-security-lab`에서 추가).
+프롬프트 인젝션(직접·간접/RAG), 안전하지 않은 출력 처리, 과도한 에이전시(Excessive Agency)를
 각각 **취약 버전과 안전 버전 쌍**으로 시험할 수 있습니다. 기본값은 결정론적 오프라인
 mock 모델이라 GPU·네트워크·API 키 없이 공격이 재현되며, `APP_LAB_LLM_PROVIDER=ollama`로
 실제 로컬 모델(Ollama)로 바꿀 수도 있습니다. 자세한 실행법은
@@ -59,7 +59,6 @@ mock 모델이라 GPU·네트워크·API 키 없이 공격이 재현되며, `APP
 참고하세요.
 
 ```bash
-git checkout claude/llm-security-lab
 cd api-security-lab && mvn spring-boot:run
 ```
 
